@@ -73,3 +73,27 @@ This is an upper-bound estimate based on the previous expected monitoring freque
 This portfolio provides a high-level summary of the project.
 
 Internal datasets, operational SQL queries and confidential business information have not been published.
+
+## Skills Demonstrated
+
+### Data Infrastructure & Tools
+- Working with enterprise data platforms.
+- Configuring scheduled data processing.
+- Integrating analytical tools.
+
+### Data Engineering
+- SQL query development.
+- Automated historical data collection.
+- Data transformation and integration.
+- Data validation.
+
+### Data Visualisation
+- Power BI dashboard development.
+- Operational KPI reporting.
+- Interactive data exploration.
+
+### Data Analytics
+- Workload distribution analysis.
+- Time-series trend analysis.
+- Bottleneck identification.
+- Operational performance evaluation.
