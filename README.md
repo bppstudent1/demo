@@ -1,45 +1,93 @@
 # BPP Student
-## Data & Insight Analyst | Data Science Portfolio
+### Data & Insight Analyst | Data Science Portfolio
 
-Welcome to my data science portfolio.
+Welcome to my professional data science portfolio.
 
-I am a Data & Insight Analyst with experience in data engineering, business intelligence, operational analytics and data visualisation.
+I am an ALS Data & Insight Analyst with experience in
+data engineering, business intelligence, data visualisation
+and operational analytics.
 
-I am currently undertaking a Level 6 Data Scientist Apprenticeship with BPP.
+I am currently undertaking a Level 6 Data Scientist
+Apprenticeship with BPP.
+
+My work focuses on transforming complex data into
+meaningful insights that support business decisions.
+
+---
 
 ## Technical Skills
 
-- SQL
-- Databricks
-- Microsoft Power BI
-- DAX
-- Power Query M
-- Python
-- Data Engineering
-- Data Visualisation
-- Statistical Forecasting
-- Data Quality and Validation
+| Area | Technologies |
+|---|---|
+| Data Engineering | SQL, Databricks, Power Query |
+| Data Analysis | Python, pandas, DAX |
+| Data Visualisation | Microsoft Power BI |
+| Statistical Modelling | ARIMA, SARIMA, Seasonal Naïve |
+| Data Integration | REST APIs, JSON, Power Query M |
+| Data Quality | Validation, Transformation, Reconciliation |
 
-## Projects
+---
+
+## Featured Projects
 
 ### 1. Northampton Crime Analysis and Forecasting
 
-Analysis of approximately 29,736 police-recorded crime incidents using Power BI, Python and the Police UK API.
+**Data Science Project | BPP Level 6 Apprenticeship**
 
-Developed and evaluated Seasonal Naive, ARIMA and SARIMA forecasting models.
+Analysis of publicly available police-recorded crime data
+to investigate historical patterns and forecast future
+crime volumes in Northampton Town Centre.
 
-**[View Project](Northampton-Crime-Analysis/README.md)**
+**Key achievements:**
+- Automated monthly data extraction using the Police UK API.
+- Analysed approximately 29,736 crime records.
+- Developed three forecasting models.
+- Evaluated model accuracy using MAE, RMSE and MAPE.
+- Identified Seasonal Naïve as the best-performing model.
+
+[View Northampton Crime Analysis](Northampton-Crime-Analysis/README.md)
+
+---
 
 ### 2. Boxed Replen Chute Monitoring and Bottleneck Analysis
 
-Developed an automated operational monitoring atabricks, SQL and Power BI.
+**Impact Evaluation Project | BPP Level 6 Apprenticeship**
 
-The project demonstrates data engineering, process automation and operational analytics.
+Developed an automated operational monitoring solution
+using Databricks, SQL and Power BI.
 
-**[View Project](Boxed-Replen-Chute-Analysis/README.md)**
+**Key achievements:**
+- Automated hourly data collection.
+- Improved historical data availability.
+- Developed interactive operational dashboards.
+- Identified workload distribution patterns.
+- Supported operational management decisions.
 
-## About This Portfolio
+[View Boxed Replen Chute Analysis](Boxed-Replen-Chute-Analysis/README.md)
 
-These projects demonstrate the application of data science, data engineering and analytical techniques to real-world problems.
+---
 
-They were developed as part of my professional development and Level 6 Data Scientist Apprenticeship.
+## Professional Development
+
+These projects demonstrate the application of:
+
+- Data Infrastructure & Tools
+- Data Engineering
+- Data Visualisation & Dashboards
+- Data Analytics
+- Statistical Forecasting
+- Critical Evaluation
+- Ethical Data Practice
+
+The projects were developed as part of my
+Level 6 Data Scientist Apprenticeship with BPP.
+
+---
+
+## Portfolio Information
+
+This portfolio contains project documentation and
+selected technical examples.
+
+Confidential business information and internal
+operational datasets are not publicly shared.
