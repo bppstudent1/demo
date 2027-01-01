@@ -104,3 +104,21 @@ The selected model was used to forecast recorded crime volumes from October 2026
 ### Future Crime Forecast
 
 ![Future Crime Forecast](screenshots/future-forecast.png)
+
+## Technical Implementation
+
+The project uses Power Query M and embedded Python scripts
+to automate data acquisition, preparation and forecasting.
+
+### Power Query Scripts
+
+- [Police UK API Function](power-query/fnGetCrimeData.pq)
+- [Monthly Data Preparation](power-query/CrimeForecast.pq)
+- [ARIMA Forecasting](power-query/CrimeARIMA.pq)
+- [SARIMA Forecasting](power-query/CrimeSARIMA.pq)
+
+Python forecasting models were executed within Power BI
+using the Python.Execute() function in Power Query.
+
+The forecasting models were evaluated against six months
+of previously unseen crime data.
