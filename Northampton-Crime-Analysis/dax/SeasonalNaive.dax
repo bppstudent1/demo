@@ -1,0 +1,13 @@
+Seasonal Naive Forecast =
+VAR CurrentMonth = CrimeForecast[Month Date]
+VAR PreviousYearMonth = EDATE(CurrentMonth, -12)
+
+RETURN
+IF(
+    CrimeForecast[Dataset] = "Testing",
+    LOOKUPVALUE(
+        CrimeForecast[Crime Count],
+        CrimeForecast[Month Date], PreviousYearMonth
+    ),
+    BLANK()
+)
