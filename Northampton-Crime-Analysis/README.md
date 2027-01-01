@@ -122,3 +122,7 @@ using the Python.Execute() function in Power Query.
 
 The forecasting models were evaluated against six months
 of previously unseen crime data.
+
+### DAX Forecasting
+
+- [Seasonal Naïve Baseline](dax/SeasonalNaive.dax)
