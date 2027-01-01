@@ -1,4 +1,4 @@
-# Mariusz Worobiec
+# BPP Student
 ## Data & Insight Analyst | Data Science Portfolio
 
 Welcome to my data science portfolio.
