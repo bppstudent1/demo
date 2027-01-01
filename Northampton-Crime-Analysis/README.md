@@ -90,3 +90,17 @@ The selected model was used to forecast recorded crime volumes from October 2026
 - Evaluate alternative forecasting models.
 - Investigate socioeconomic factors.
 - Apply rolling-window forecast validation.
+
+## Power BI Dashboard
+
+### Crime Overview
+
+![Crime Overview](screenshots/crime-overview.png)
+
+### Forecast Model Evaluation
+
+![Forecast Model Evaluation](screenshots/model-evaluation.png)
+
+### Future Crime Forecast
+
+![Future Crime Forecast](screenshots/future-forecast.png)
