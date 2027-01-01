@@ -36,7 +36,7 @@ Developed an automated operational monitoring atabricks, SQL and Power BI.
 
 The project demonstrates data engineering, process automation and operational analytics.
 
-**Boxed-Replen-Chute-Analysis/README.md**
+**[View Project](Boxed-Replen-Chute-Analysis/README.md)**
 
 ## About This Portfolio
 
